@@ -1,0 +1,13 @@
+{
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://mheqnatilvwuhwwrelux.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "YOUR_SUPABASE_ANON_KEY_HERE",
+    "SUPABASE_SERVICE_ROLE_KEY": "YOUR_SUPABASE_SERVICE_ROLE_KEY_HERE",
+    "VITE_SUPABASE_URL": "https://mheqnatilvwuhwwrelux.supabase.co",
+    "VITE_SUPABASE_ANON_KEY": "YOUR_VITE_SUPABASE_ANON_KEY_HERE",
+    "VITE_GOOGLE_CLIENT_ID": "YOUR_GOOGLE_CLIENT_ID_HERE",
+    "VITE_GOOGLE_AUTH_PROXY": "https://designarena.ai/auth/google/callback",
+    "FULLSTACK_PROJECT_REF": "mheqnatilvwuhwwrelux",
+    "FULLSTACK_RESTORE_API_URL": "https://designarena.ai/api/fullstack-restore"
+  }
+}
